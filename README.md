@@ -137,7 +137,7 @@ Depending on project scope:
 
 ## Inspirations
 
-### Games
+### Game Inspirations
 
 - Hades
 - Slay the Spire
@@ -147,7 +147,7 @@ Depending on project scope:
 - Noita
 - Risk of Rain
 
-### Conceptual inspirations
+### Conceptual Inspirations
 
 - Chinese astronomy
 - Daoist cosmology
