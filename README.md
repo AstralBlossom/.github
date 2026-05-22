@@ -87,7 +87,7 @@ Players do not simply become stronger.
 
 Instead:
 
-- excessive White Tiger energy may drive enemies berserk
+- Excessive White Tiger energy may drive enemies berserk
 - Vermilion Bird imbalance may ignite the battlefield
 - Black Tortoise dominance may freeze time itself
 
@@ -152,8 +152,8 @@ Depending on project scope:
 - Chinese astronomy
 - Daoist cosmology
 - Dunhuang star maps
-- cyclical philosophy
-- celestial mechanics
+- Cyclical philosophy
+- Celestial mechanics
 
 ---
 
